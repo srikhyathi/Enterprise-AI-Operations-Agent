@@ -1,4 +1,18 @@
-# Enterprise AI Operations Agent
+# ShadowGuard AI — Enterprise AI Operations & Autonomous Governance Agent
+
+[![Mitigata CyberForge](https://img.shields.io/badge/Hackathon-Mitigata%20CyberForge%20Achievement-blueviolet.svg)](https://github.com/srikhyathi/Enterprise-AI-Operations-Agent)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-Production%20Ready-teal.svg)](https://fastapi.tiangolo.com/)
+[![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED.svg)](https://www.docker.com/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-Manifests-326CE5.svg)](https://kubernetes.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+> **Hackathon Achievement**: Developed as **ShadowGuard AI** during **Mitigata's CyberForge Hackathon** — an autonomous enterprise governance and AIOps engine featuring human-in-the-loop approvals, real-time anomaly detection, automated root-cause correlation, and safe policy-guided remediation.
+
+---
+
+## Overview
+A complete software-only AIOps and enterprise governance portfolio project.
 
 A complete software-only AIOps portfolio project.
 
